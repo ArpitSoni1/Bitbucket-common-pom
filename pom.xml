@@ -432,7 +432,7 @@
         <amps.version>8.1.2</amps.version>
         <plugin.testrunner.version>2.0.2</plugin.testrunner.version>
         <osgi.javaconfig.version>0.6.0</osgi.javaconfig.version>
-        <spring.version>7.0.11</spring.version>
+        <spring.version>7.1.0</spring.version>
         <tess4j.version>5.20.0</tess4j.version>
         <lept4j.version>1.24.0</lept4j.version>
         <atlassian.plugin.key>${project.groupId}.${project.artifactId}</atlassian.plugin.key>
